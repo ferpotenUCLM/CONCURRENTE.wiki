@@ -33,8 +33,12 @@ Ejemplos de ejecuciones :
 ![image](https://github.com/user-attachments/assets/79409789-0111-49b2-aaf2-c41cc5933fcd)
 ![image](https://github.com/user-attachments/assets/e64389b0-bc6b-4612-9781-d6bf8d3577c9)
 
-## Impresión :   getpid, getppid - get process identification
+## Impresión del pid de un proceso y el pid de su padre :
+   
+getpid, getppid - get process identification
 
 https://man7.org/linux/man-pages/man2/getpid.2.html
+
+![image](https://github.com/user-attachments/assets/8dbf4ffd-95a9-476b-b957-327620a99275)
 
 
