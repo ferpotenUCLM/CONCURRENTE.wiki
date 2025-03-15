@@ -7,9 +7,9 @@ pid = 0 <-- proceso hijo , pid>0 <-- proceso padre, pid =-1 <--error
 
 https://man7.org/linux/man-pages/man2/fork.2.html
 
-#include <unistd.h>
-#include <stdio.h>
-#include <stdlib.h>
+    #include <unistd.h>
+    #include <stdio.h>
+    #include <stdlib.h>
 
     int main(int argc,char **argv)
     {
