@@ -87,3 +87,6 @@ Por ello se pueden dar árboles de procesos , para ello vamos a ver como se gene
 
 ![image](https://github.com/user-attachments/assets/78dbe960-3d38-4bbb-8473-09ec75456e27)
 
+En este caso se producen 2^3 procesos. El esquema de procesos será el siguiente : 
+
+
