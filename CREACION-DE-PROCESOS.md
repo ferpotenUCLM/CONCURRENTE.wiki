@@ -1,4 +1,4 @@
-# USO DE FORK Y EXECV
+# USO DE FORK
 
 Función que crea un proceso, el cual será una réplica de su padre.
 ''' int pid = fork(); '''
@@ -50,4 +50,7 @@ El padre del primer proceso creado es la misma terminal bash.
 ![Sin título](https://github.com/user-attachments/assets/5d5fd020-96e0-4855-a6e3-20bd9c455400)
 
 
+## USO DE FORK VAIRAS VECES 
 
+Cuando usamos la función fork varias veces el esquema de nuestro programa cambia drásticamente .
+Por ello se pueden dar árboles de procesos , para ello vamos a ver como se generan dependiendo de como usemos el fork().
