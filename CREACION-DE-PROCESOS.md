@@ -84,3 +84,6 @@ Cuando usamos la función fork varias veces el esquema de nuestro programa cambi
 Por ello se pueden dar árboles de procesos , para ello vamos a ver como se generan dependiendo de como usemos el fork().
 
 ![image](https://github.com/user-attachments/assets/f201b80f-8d65-4a26-baba-5bf97b49b93c)
+
+![image](https://github.com/user-attachments/assets/78dbe960-3d38-4bbb-8473-09ec75456e27)
+
