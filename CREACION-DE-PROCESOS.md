@@ -42,6 +42,34 @@ https://man7.org/linux/man-pages/man2/getpid.2.html
 ![image](https://github.com/user-attachments/assets/8dbf4ffd-95a9-476b-b957-327620a99275)
 ![image](https://github.com/user-attachments/assets/a20aae17-5b35-495c-9175-a475c7e84c6d)
 
+    #include <unistd.h>
+    #include <stdio.h>
+    #include <stdlib.h>
+    #include <stdbool.h>
+
+    int main(int argc,char **argv)
+    {
+      pid_t pid;
+      pid = fork();
+
+      if(pid == 0)
+      {
+        sleep(5);
+        printf("Proceso Hijo %d cuyo padre es %d. \n",getpid(),getppid());
+        while(true);
+      }
+      else if(pid > 0)
+      {
+        sleep(1);
+        printf("Proceso Padre PID %d cuyo padre es %d. \n",getpid(),getppid());
+        while(true);
+      }
+      else
+      {
+        printf("Error.\n");
+      }
+    }
+
 ### ¿ Como funciona ?
 
 Esquema de como es el esquema de procesos anteriormente ejecutado.
@@ -52,5 +80,7 @@ El padre del primer proceso creado es la misma terminal bash.
 
 ## USO DE FORK VAIRAS VECES 
 
-Cuando usamos la función fork varias veces el esquema de nuestro programa cambia drásticamente .
+Cuando usamos la función fork varias veces el esquema de nuestro programa cambia exponencialemte 2^n.
 Por ello se pueden dar árboles de procesos , para ello vamos a ver como se generan dependiendo de como usemos el fork().
+
+![image](https://github.com/user-attachments/assets/f201b80f-8d65-4a26-baba-5bf97b49b93c)
