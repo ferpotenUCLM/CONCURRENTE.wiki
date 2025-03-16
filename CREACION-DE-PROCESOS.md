@@ -120,3 +120,8 @@ Para esto tenemos que evitar que el proceso padre siga creando procesos , es dec
 
 
 ![image](https://github.com/user-attachments/assets/b76a6a8f-71fe-4f49-9f9a-c976a752ce6c)
+
+#### Y si ahora queremos que los procesos solo los cree el primer proceso padre : 
+
+![image](https://github.com/user-attachments/assets/4405529a-14ac-49e2-86ca-7256ac212a84)
+![image](https://github.com/user-attachments/assets/33e06914-96a2-49b4-8633-c39f28ca2ac3)
