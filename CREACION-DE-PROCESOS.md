@@ -125,3 +125,8 @@ Para esto tenemos que evitar que el proceso padre siga creando procesos , es dec
 
 ![image](https://github.com/user-attachments/assets/4405529a-14ac-49e2-86ca-7256ac212a84)
 ![image](https://github.com/user-attachments/assets/33e06914-96a2-49b4-8633-c39f28ca2ac3)
+
+### Como creamos un árbol de procesos dirigido : 
+
+![image](https://github.com/user-attachments/assets/2704605d-afee-48c2-ac17-beebabb715ac)
+
