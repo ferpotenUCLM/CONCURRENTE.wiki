@@ -117,3 +117,6 @@ Para esto tenemos que evitar que el proceso padre siga creando procesos , es dec
       sleep(1);
 
     }
+
+
+![image](https://github.com/user-attachments/assets/b76a6a8f-71fe-4f49-9f9a-c976a752ce6c)
