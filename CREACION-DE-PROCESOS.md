@@ -91,11 +91,28 @@ En este caso se producen 2^3 procesos. El esquema de procesos será el siguiente
 
 ![Sin título](https://github.com/user-attachments/assets/ceb2cd3d-9086-47f4-a284-65c65cb62dfc)
 
-### Ahora por ejemplo intentaremos seguir crear un arbol 2^n veces :   
+### Ahora por ejemplo intentaremos seguir crear un árbol 2^n veces :   
 
 ![image](https://github.com/user-attachments/assets/c47b97a3-318b-4e66-9c06-6716b2ac51e5)
 ![image](https://github.com/user-attachments/assets/c4f2d2fc-815e-49ea-b230-e534bb79380a)
 
 ### Como crear un árbol de procesos lineal : (uno detrás de otro , solo forkea el último hijo)
+Para esto tenemos que evitar que el proceso padre siga creando procesos , es decir limitarlo de alguna manera .
+#include <unistd.h>
+    #include <stdio.h>
+    #include <stdlib.h>
+    #include <stdbool.h>
 
+    int main(int argc,char **argv)
+    {
+      int i,n;
+      printf("Introduce n veces que vamos a realizar fork para crear 2^n procesos :\n");
+      scanf("%d", &n);
+      for(i=0;i<n;i++)
+      {
+        if(fork() != 0) break; //si no eres el hijo no hagas fork (break interrumpe el ciclo fork)
+      }
+      printf("Proceso %d cuyo padre es %d. \n",getpid(),getppid());
+      sleep(1);
 
+    }
