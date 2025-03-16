@@ -91,5 +91,10 @@ En este caso se producen 2^3 procesos. El esquema de procesos será el siguiente
 
 ![Sin título](https://github.com/user-attachments/assets/ceb2cd3d-9086-47f4-a284-65c65cb62dfc)
 
+### Ahora por ejemplo intentaremos seguir crear un arbol 2^n veces :   
+
+![image](https://github.com/user-attachments/assets/c4f2d2fc-815e-49ea-b230-e534bb79380a)
+ 
+![image](https://github.com/user-attachments/assets/c47b97a3-318b-4e66-9c06-6716b2ac51e5)
 
 
