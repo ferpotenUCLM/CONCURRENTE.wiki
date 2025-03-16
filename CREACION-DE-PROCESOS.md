@@ -98,7 +98,8 @@ En este caso se producen 2^3 procesos. El esquema de procesos será el siguiente
 
 ### Como crear un árbol de procesos lineal : (uno detrás de otro , solo forkea el último hijo)
 Para esto tenemos que evitar que el proceso padre siga creando procesos , es decir limitarlo de alguna manera .
-#include <unistd.h>
+
+    #include <unistd.h>
     #include <stdio.h>
     #include <stdlib.h>
     #include <stdbool.h>
